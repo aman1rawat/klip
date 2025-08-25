@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>klip</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header id="heading">
+            klip
+        </header>
+
+        <textarea id="text-box" placeholder="Enter you text ..."></textarea>
+
+        <br>
+        <div id="settings">
+            <label for="time-limit">Time Limit :</label>
+            <select id="time-limit">
+                <option value="1">1 min</option>
+                <option value="2">2 min</option>
+                <option value="5">5 min</option>
+                <option value="10">10 min</option>
+            </select>
+
+
+            <input type="checkbox" id="one-time-checkbox">
+            <label for="one-time-checkbox">One Time Share</label>
+        </div>
+
+        <div id="actions">
+            <button id="send-button">SEND</button>
+            <button id="fetch-button">FETCH</button>
+            <input type="text" id="code-box" placeholder="Enter the code">
+            <button id="copy-button">COPY</button>
+        </div>
+    <script src="script.js"></script>
+    </body>
+</html>
