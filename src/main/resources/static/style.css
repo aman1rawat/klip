@@ -1,111 +1,158 @@
 body{
+    margin : 0px;
+    padding : 0px;
     font-family : "Courier New", monospace;
-    background-color : #212529;
+    background-color : #141414;
+    color : #D3D3D3;
 }
 
+button, select{font-family: monospace;}
+
+
 #heading{
-    margin-top : 25px;
-    font-size : 100px;
+    padding-top : 15px;
+    padding-bottom : 5px;
+    font-size : 110px;
     text-align : center;
-    color : #ADB5BD;
+}
+
+#send-section{
+    height : 280px;
+}
+
+#fetch-section{
+    margin-top : 40px;
+    height : 280px;
 }
 
 textarea{
-    background-color : #DEE2E6;
-    font-size : 20px;
-
-    height : 300px;
-    width : 800px;
-    border-radius : 15px;
-    resize : none;
-    overflow : auto;
+    height : 150px;
+    width : 1400px;
+    border-radius : 10px;
+    background-color : #222222;
+    padding : 10px;
     outline : none;
-
+    resize : none;
+    margin-left : 100px;
     margin-top : 30px;
-    margin-left : 420px;
-
-    padding : 20px;
-}
-
-#one-time{
-    height : 25px;
-    width : 25px;
-
-    margin-left : 460px;
-    margin-top : 25px;
-}
-
-#one-time-label{
-    vertical-align : middle;
-}
-
-#settings{
-    gap : 10px;
-    margin-left : 470px;
-    margin-top : 20px;
-
-    display: flex;
-    align-items: center;
-
-    font-size : 25px;
-    color : #ADB5BD;
-}
-
-#one-time-checkbox{
-    margin-left : 200px;
-    height : 23px;
-    width : 23px;
+    font-size : 20px;
+    color : #D3D3D3;
 }
 
 #time-limit{
-    border-radius : 10px;
+    margin-top : 10px;
+    display : flex;
+    align-items : center;
+    width : 680px;
+}
+
+#time-limit-list{
     text-align : center;
-    font-size : 17px;
-    height : 25px;
-    width : 100px;
-}
-
-#send-button{
-    border-radius : 10px;
+    margin-left : 10px;
+    border-radius : 5px;
+    background-color : #D3D3D3;
     font-size : 20px;
-    height : 40px;
-    width : 80px;
 }
 
-#fetch-button{
-    border-radius : 10px;
-    margin-left : 120px;
-    font-size : 20px;
-    height : 40px;
-    width : 80px;
+#one-time-check{
+    margin-top : 10px;
+    margin-left : 90px;
+    width : 600px;
+    display : flex;
+    align-items : center;
 }
 
-#copy-button{
-    border-radius : 10px;
-    margin-left : 120px;
-    font-size : 20px;
-    height : 40px;
-    width : 80px;
+#one-time-checkbox{
+    margin-left : 10px;
+    height : 30px;
+    width : 30px;
+    border-radius : 5px;
 }
 
-#actions{
-    gap : 10px;
-    margin-left : 520px;
-    margin-top : 40px;
-
-    display: flex;
-    align-items: center;
-
-    font-size : 25px;
-    color : #ADB5BD;
+#fetch-code{
+    width : 600px;
+    margin-top : 12px;
+    margin-left : 130px;
+    display : flex;
+    align-items : center;
 }
 
 #code-box{
-    outline : none;
-    border-radius : 10px;
-    color : #000000;
-    text-align : center;
+    margin-left : 10px;
+    border-radius : 5px;
+    background-color : #D3D3D3;
     font-size : 20px;
-    height : 35px;
-    width : 150px;
+    width : 80px;
+    text-align : center;
+    outline : none;
 }
+
+#fetch-button{
+    margin-left : 20px;
+    font-size : 20px;
+    height : 30px;
+    width : 80px;
+    background-color : #D3D3D3;
+    border-radius : 7px;
+}
+
+#copy-button{
+    position : absolute;
+    right : 190px;
+    bottom  : 210px;
+    font-size : 20px;
+    height : 40px;
+    width : 40px;
+    background-color : #D3D3D3;
+    border-radius : 10px;
+}
+
+#send-button{
+    margin-left : 20px;
+    font-size : 20px;
+    height : 30px;
+    width : 80px;
+    background-color : #D3D3D3;
+    border-radius : 5px;
+}
+
+#generate-url-button{
+    margin-left : 20px;
+    font-size : 20px;
+    height : 30px;
+    width : 190px;
+    background-color : #D3D3D3;
+    border-radius : 5px;
+}
+
+#send-options{
+    margin-top : 10px;
+    margin-left : 125px;
+    width : 500px;
+    display : flex;
+    align-items : center;
+}
+
+#send-parameters{
+    width : 1380px;
+    display : flex;
+    justify-content : space-between;
+    margin-left : 125px;
+}
+
+.instruction{
+    font-size : 22px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

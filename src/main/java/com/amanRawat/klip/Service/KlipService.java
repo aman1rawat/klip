@@ -3,14 +3,17 @@ package com.amanRawat.klip.Service;
 import com.amanRawat.klip.DTO.KlipRequest;
 import com.amanRawat.klip.Entity.KlipEntity;
 import com.amanRawat.klip.Repository.KlipRepository;
+import jakarta.transaction.Transactional;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
 import java.util.Optional;
+import java.util.logging.Logger;
 
 @Service
 public class KlipService {
+    private final Logger logger = Logger.getLogger("Service Logger");
     private final KlipRepository klipRepository;
 
     KlipService(KlipRepository klipRepository){
@@ -56,6 +59,7 @@ public class KlipService {
     }
 
     @Scheduled(fixedRate = 60000)
+    @Transactional
     public void cleanExpired(){
         klipRepository.deleteByExpiryTimeBefore(LocalDateTime.now());
     }
